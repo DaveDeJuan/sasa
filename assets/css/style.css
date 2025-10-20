@@ -1,0 +1,162 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  transition: background-color 0.3s ease-in-out;
+}
+
+/* Hero section animation */
+.hero-section {
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+  animation: fadeInHero 1.5s ease-in-out;
+}
+@keyframes fadeInHero {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Navbar transitions */
+.navbar {
+  transition: background-color 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+.navbar.scrolled {
+  background-color: #000 !important;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Card & box hover animation */
+.card, .p-3 {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover, .p-3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Image hover zoom */
+.card img {
+  transition: transform 0.4s ease, filter 0.3s ease;
+}
+.card:hover img {
+  transform: scale(1.05);
+  filter: brightness(90%);
+}
+
+/* Button hover */
+.btn-primary {
+  transition: all 0.3s ease-in-out;
+}
+.btn-primary:hover {
+  background-color: #0069d9;
+  transform: scale(1.05);
+}
+
+/* Fade-up animation for cards and sections */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer animation */
+footer {
+  animation: fadeInFooter 1s ease-in-out;
+}
+@keyframes fadeInFooter {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --------------------------------------- */
+/* ✨ NEW COLLECTION BANNER SECTION STYLES */
+/* --------------------------------------- */
+#collection-banner {
+  margin-top: 80px;
+  background: #fff;
+  overflow: hidden;
+}
+
+#collection-banner .banner-left img {
+  filter: brightness(95%);
+  transition: all 0.6s ease;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+#collection-banner .banner-left img:hover {
+  filter: brightness(105%);
+  transform: scale(1.03);
+}
+
+#collection-banner .text-area {
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #fdf5f7;
+  padding: 60px;
+  transition: background 0.3s ease;
+}
+
+#collection-banner .text-area:hover {
+  background: #ffe8ef;
+}
+
+#collection-banner h2 {
+  font-size: 2rem;
+  color: #e75480;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+#collection-banner p {
+  color: #6c757d;
+  margin-bottom: 25px;
+}
+
+#collection-banner .btn-outline-dark {
+  border: 2px solid #333;
+  transition: all 0.3s ease;
+}
+
+#collection-banner .btn-outline-dark:hover {
+  background-color: #e75480;
+  border-color: #e75480;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  #collection-banner {
+    text-align: center;
+  }
+
+  #collection-banner h2 {
+    font-size: 1.6rem;
+  }
+
+  #collection-banner p {
+    font-size: 0.95rem;
+  }
+
+  #collection-banner .text-area {
+    padding: 40px 20px;
+    height: auto;
+  }
+
+  #collection-banner .banner-left img {
+    height: 300px;
+  }
+}
